@@ -18,19 +18,22 @@
 
 В приложении предусмотрены профили **SAFE**, **BALANCED**, **LOW END**, **LAPTOP**, **COMPETITIVE** и **SAMURAI**. Перед применением можно посмотреть состав профиля и предупреждения о его применимости.
 
-![Раздел игровых профилей](docs/screenshots/profiles.png)
+![Раздел игровых профилей]
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0ae0e8ce-6698-4ea3-b9d0-87cdef9a997d" />
 
 ## Службы Windows
 
 В разделе отображаются сведения о службах, их состоянии, назначении и применимости к компьютеру. Перед изменением службы прочитайте предупреждения. Возможность восстановления зависит от конкретной настройки.
 
-![Раздел служб Windows](docs/screenshots/services.png)
+![Раздел служб Windows]
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ea7da4b9-ff13-42eb-846f-94b14e6d61b9" />
 
 ## Восстановление и резервные копии
 
 Раздел восстановления показывает поддерживаемые изменения, для которых доступен откат. Здесь также находятся инструменты для работы с копиями конфигов и данными программы.
 
-![Раздел восстановления](docs/screenshots/recovery.png)
+![Раздел восстановления]
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/80ed638f-3bfb-4b25-952d-1accc9d28e49" />
 
 ## Важно
 
