@@ -41,6 +41,7 @@
 Результат зависит от оборудования, версии Windows, драйверов и настроек игры. **Прирост FPS не гарантируется.** Перед применением изменений ознакомьтесь с их описанием и предупреждениями.
 
 CS2 и Counter-Strike являются товарными знаками Valve Corporation. Проект не связан с Valve Corporation.
+
 ПАРОЛЬ НА БЕСПЛАТНУЮ ПОДПИСКУ НА МЕСЯЦ Afsr4e_itwAAqMABc5JcXtt5GKIRjxoaiWot_8Z0ccVJj6Gc4awowhjUd0hIMsQzL8ot8EVBEkb2Tg6x9D21YBLNnZhv6Xdtu2WtVPA ввести до 07.01.2027
 
 ## Автор
