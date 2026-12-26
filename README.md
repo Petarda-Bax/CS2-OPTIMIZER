@@ -1,6 +1,7 @@
 # CS2 OPTIMIZER — SAMURAI EDITION
 
-**SAMURAI EDITION 4.3.0** — Windows-приложение для игроков Counter-Strike 2: диагностика компьютера, игровые профили, настройки системы и инструменты для анализа производительности.
+**SAMURAI EDITION 4.3.2
+** — Windows-приложение для игроков Counter-Strike 2: диагностика компьютера, игровые профили, настройки системы и инструменты для анализа производительности.
 
 ![Главная панель CS2 OPTIMIZER — SAMURAI EDITION]
 <img width="1920" height="1078" alt="image" src="https://github.com/user-attachments/assets/0a305b6a-ae86-4395-931f-b2087e951410" />
